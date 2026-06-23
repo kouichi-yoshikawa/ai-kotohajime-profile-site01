@@ -1,0 +1,8 @@
+# Codex / agent working files
+.agents/
+.codex/
+
+# Local deployment and OS files
+.vercel/
+.DS_Store
+Thumbs.db
